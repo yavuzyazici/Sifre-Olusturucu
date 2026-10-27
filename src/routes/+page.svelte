@@ -7,9 +7,13 @@
 	import { contentBlocks } from '$lib/data/sections';
 	import {
 		OG_IMAGE,
+		OG_IMAGE_ALT,
+		OG_IMAGE_HEIGHT,
+		OG_IMAGE_WIDTH,
 		PAGE_DESCRIPTION,
 		PAGE_TITLE,
-		SITE_URL,
+		PAGE_URL,
+		SITE_NAME,
 		structuredDataTags
 	} from '$lib/data/structuredData';
 </script>
@@ -22,14 +26,18 @@
 		content="şifre oluşturucu, sifre oluşturucu, sifre olusturucu, sifre olustur, güçlü şifre oluşturucu, güvenli şifre oluşturucu, parola oluşturucu"
 	/>
 	<meta name="robots" content="index, follow" />
-	<link rel="canonical" href={SITE_URL} />
+	<link rel="canonical" href={PAGE_URL} />
 
 	<!-- Open Graph -->
 	<meta property="og:title" content={PAGE_TITLE} />
 	<meta property="og:description" content={PAGE_DESCRIPTION} />
 	<meta property="og:image" content={OG_IMAGE} />
-	<meta property="og:url" content={SITE_URL} />
+	<meta property="og:image:width" content={String(OG_IMAGE_WIDTH)} />
+	<meta property="og:image:height" content={String(OG_IMAGE_HEIGHT)} />
+	<meta property="og:image:alt" content={OG_IMAGE_ALT} />
+	<meta property="og:url" content={PAGE_URL} />
 	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content={SITE_NAME} />
 	<meta property="og:locale" content="tr_TR" />
 
 	<!-- Twitter -->
@@ -37,6 +45,7 @@
 	<meta name="twitter:title" content={PAGE_TITLE} />
 	<meta name="twitter:description" content={PAGE_DESCRIPTION} />
 	<meta name="twitter:image" content={OG_IMAGE} />
+	<meta name="twitter:image:alt" content={OG_IMAGE_ALT} />
 
 	{@html structuredDataTags()}
 </svelte:head>

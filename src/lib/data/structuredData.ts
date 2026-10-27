@@ -7,59 +7,148 @@ import { faq } from './faq';
  * göstermelidir, yoksa her kanonik adres bir 301 üzerinden geçer.
  */
 export const SITE_URL = 'https://www.sifreolusturucu.com';
+/** Ana sayfanın kanonik adresi; site haritasıyla aynı biçimde (sonda `/`). */
+export const PAGE_URL = `${SITE_URL}/`;
 export const OG_IMAGE = `${SITE_URL}/resimler/sifre-olusturucu-og.png`;
+export const OG_IMAGE_WIDTH = 2121;
+export const OG_IMAGE_HEIGHT = 1114;
+export const OG_IMAGE_ALT = 'Şifre Oluşturucu logosu';
 
 export const GITHUB_URL = 'https://github.com/yavuzyazici/Sifre-Olusturucu';
+export const GITHUB_PROFILE_URL = 'https://github.com/yavuzyazici';
 export const AUTHOR_NAME = 'Yavuz Selim Yazıcı';
 export const AUTHOR_TITLE = 'Yavuz Yazıcı';
 export const AUTHOR_URL = 'https://www.yavuzyazici.com';
 
-export const PAGE_TITLE = 'Şifre Oluşturucu, Güvenli ve Güvenilir Parola Oluştur';
+export const SITE_NAME = 'Şifre Oluşturucu';
+export const PAGE_TITLE = 'Şifre Oluşturucu – Güçlü, Rastgele ve Güvenli Şifre Oluştur';
 export const PAGE_DESCRIPTION =
-	'Şifre Oluşturucu uygulamamızı kullanarak en güçlü şifre oluşturun! Ücretsiz şifre oluşturucumuzla güvenli ve karmaşık şifre oluşturun.';
+	'Güçlü, rastgele şifre ve parola oluşturun. Şifreler tarayıcınızda kriptografik olarak üretilir, hiçbir sunucuya gönderilmez. Ücretsiz, kayıtsız, açık kaynak.';
 
-const softwareApplication = {
-	'@context': 'https://schema.org',
-	'@type': 'SoftwareApplication',
-	name: 'Şifre Oluşturucu',
-	operatingSystem: 'All',
-	applicationCategory: 'Utility',
-	offers: {
-		'@type': 'Offer',
-		price: '0.00',
-		priceCurrency: 'USD'
-	}
+/**
+ * İçeriğin son gözden geçirildiği tarih (YYYY-AA-GG). Sayfadaki "Son
+ * güncelleme" satırı, şemadaki dateModified ve site haritasındaki lastmod
+ * buradan beslenir; içerik değiştiğinde elle güncelleyin.
+ */
+export const CONTENT_UPDATED = '2026-10-27';
+
+const LANG = 'tr-TR';
+
+/** Kararlı kimlikler: düğümler birbirine @id ile bağlanır. */
+const ids = {
+	website: `${PAGE_URL}#website`,
+	webpage: `${PAGE_URL}#webpage`,
+	app: `${PAGE_URL}#webapp`,
+	organization: `${PAGE_URL}#organization`,
+	image: `${PAGE_URL}#primaryimage`,
+	faq: `${PAGE_URL}#faq`,
+	sourceCode: `${PAGE_URL}#sourcecode`,
+	person: `${AUTHOR_URL}/#person`
+};
+
+const website = {
+	'@type': 'WebSite',
+	'@id': ids.website,
+	url: PAGE_URL,
+	name: SITE_NAME,
+	alternateName: 'sifreolusturucu.com',
+	description: PAGE_DESCRIPTION,
+	inLanguage: LANG,
+	publisher: { '@id': ids.organization }
 };
 
 const webPage = {
-	'@context': 'https://schema.org',
 	'@type': 'WebPage',
-	name: 'Şifre Oluşturucu',
+	'@id': ids.webpage,
+	url: PAGE_URL,
+	name: PAGE_TITLE,
+	description: PAGE_DESCRIPTION,
+	inLanguage: LANG,
+	dateModified: CONTENT_UPDATED,
+	isPartOf: { '@id': ids.website },
+	about: { '@id': ids.app },
+	mainEntity: { '@id': ids.app },
+	primaryImageOfPage: { '@id': ids.image },
+	image: { '@id': ids.image },
+	author: { '@id': ids.person }
+};
+
+const primaryImage = {
+	'@type': 'ImageObject',
+	'@id': ids.image,
+	url: OG_IMAGE,
+	contentUrl: OG_IMAGE,
+	width: OG_IMAGE_WIDTH,
+	height: OG_IMAGE_HEIGHT,
+	caption: OG_IMAGE_ALT,
+	inLanguage: LANG
+};
+
+const webApplication = {
+	'@type': 'WebApplication',
+	'@id': ids.app,
+	name: SITE_NAME,
+	url: PAGE_URL,
 	description:
-		'Rastgele Şifre Oluşturucu, çevrimiçi hesaplarınızı güvende tutmak için güçlü ve güvenli şifreler oluşturun.',
-	author: {
-		'@type': 'Person',
-		name: AUTHOR_NAME,
-		url: AUTHOR_URL
+		'Tarayıcıda çalışan ücretsiz şifre (parola) oluşturucu. Uzunluğu ve karakter türlerini seçin, güçlü ve rastgele şifrenizi tek tıkla kopyalayın; şifre hiçbir yere gönderilmez.',
+	applicationCategory: 'SecurityApplication',
+	operatingSystem: 'Any',
+	browserRequirements: 'JavaScript gerektirir. Güncel bir web tarayıcısı ile çalışır.',
+	inLanguage: LANG,
+	isAccessibleForFree: true,
+	featureList: [
+		'1 ile 50 karakter arası şifre uzunluğu',
+		'Büyük harf, küçük harf, rakam ve sembol seçimi',
+		'Entropiye (bit) dayalı şifre gücü göstergesi',
+		'Tek tıkla kopyalama',
+		'Şifre tarayıcıda üretilir, sunucuya gönderilmez'
+	],
+	offers: {
+		'@type': 'Offer',
+		price: '0',
+		priceCurrency: 'TRY'
 	},
-	publisher: {
-		'@type': 'Organization',
-		name: 'Şifre Oluşturucu'
-	}
+	image: { '@id': ids.image },
+	author: { '@id': ids.person },
+	publisher: { '@id': ids.organization },
+	mainEntityOfPage: { '@id': ids.webpage }
 };
 
 const organization = {
-	'@context': 'https://schema.org',
 	'@type': 'Organization',
-	name: 'Şifre Oluşturucu',
-	url: SITE_URL,
-	logo: `${SITE_URL}/sifre-olusturucu.svg`,
-	sameAs: [GITHUB_URL, AUTHOR_URL]
+	'@id': ids.organization,
+	name: SITE_NAME,
+	url: PAGE_URL,
+	logo: {
+		'@type': 'ImageObject',
+		url: `${SITE_URL}/favicon.png`,
+		contentUrl: `${SITE_URL}/favicon.png`,
+		width: 512,
+		height: 512,
+		caption: 'Şifre Oluşturucu logosu'
+	},
+	founder: { '@id': ids.person },
+	sameAs: [GITHUB_URL]
 };
 
+const person = {
+	'@type': 'Person',
+	'@id': ids.person,
+	name: AUTHOR_NAME,
+	alternateName: AUTHOR_TITLE,
+	url: AUTHOR_URL,
+	sameAs: [GITHUB_PROFILE_URL]
+};
+
+/**
+ * Google, SSS zengin sonuçlarını 2026-05'te kaldırdı; işaretleme görünür
+ * içerikle birebir eşleştiği için zararsız ve varlık anlamı için korunuyor.
+ */
 const faqPage = {
-	'@context': 'https://schema.org',
 	'@type': 'FAQPage',
+	'@id': ids.faq,
+	isPartOf: { '@id': ids.webpage },
+	inLanguage: LANG,
 	mainEntity: faq.map((item) => ({
 		'@type': 'Question',
 		name: item.question,
@@ -70,17 +159,60 @@ const faqPage = {
 	}))
 };
 
+const sourceCode = {
+	'@type': 'SoftwareSourceCode',
+	'@id': ids.sourceCode,
+	name: 'Şifre Oluşturucu kaynak kodu',
+	codeRepository: GITHUB_URL,
+	programmingLanguage: 'TypeScript',
+	author: { '@id': ids.person },
+	targetProduct: { '@id': ids.app }
+};
+
+function scriptTag(data: object): string {
+	// `<` kaçışlanarak etiketin erken kapanması engellenir.
+	return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}<\/script>`;
+}
+
 /**
- * schema.org verisini `<script type="application/ld+json">` etiketleri olarak
- * üretir. Svelte, `<svelte:head>` içinde doğrudan script etiketi kabul etmediği
- * için sonuç {@html} ile basılır; `<` kaçışlanarak etiketin erken kapanması
- * engellenir.
+ * Ana sayfanın schema.org verisini tek, bağlı bir `@graph` olarak
+ * `<script type="application/ld+json">` etiketine basar. Svelte,
+ * `<svelte:head>` içinde doğrudan script etiketi kabul etmediği için sonuç
+ * {@html} ile basılır.
  */
 export function structuredDataTags(): string {
-	return [softwareApplication, webPage, organization, faqPage]
-		.map(
-			(schema) =>
-				`<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}<\/script>`
-		)
-		.join('');
+	return scriptTag({
+		'@context': 'https://schema.org',
+		'@graph': [
+			website,
+			webPage,
+			primaryImage,
+			webApplication,
+			organization,
+			person,
+			faqPage,
+			sourceCode
+		]
+	});
+}
+
+/** Alt sayfalar için ana siteye bağlı WebPage işaretlemesi. */
+export function subPageStructuredData(page: {
+	url: string;
+	title: string;
+	description: string;
+	type?: 'WebPage' | 'AboutPage';
+}): string {
+	return scriptTag({
+		'@context': 'https://schema.org',
+		'@type': page.type ?? 'WebPage',
+		'@id': `${page.url}#webpage`,
+		url: page.url,
+		name: page.title,
+		description: page.description,
+		inLanguage: LANG,
+		dateModified: CONTENT_UPDATED,
+		isPartOf: { '@id': ids.website },
+		author: { '@id': ids.person }
+	});
 }
