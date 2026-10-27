@@ -32,6 +32,10 @@
 			</a>
 		</span>
 
+		<a href="/hakkinda/" class="text-primary hover-effect text-sm">Hakkında</a>
+
+		<a href="/gizlilik/" class="text-primary hover-effect text-sm">Gizlilik</a>
+
 		<a
 			href={GITHUB_URL}
 			title="Şifre Oluşturucu kaynak kodu GitHub'da"

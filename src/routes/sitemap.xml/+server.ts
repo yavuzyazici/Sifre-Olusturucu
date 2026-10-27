@@ -1,15 +1,23 @@
-import { SITE_URL } from '$lib/data/structuredData';
+import { CONTENT_UPDATED, SITE_URL } from '$lib/data/structuredData';
 import type { RequestHandler } from './$types';
 
 export const prerender = true;
 
-const pages: Array<{ path: string; priority: string }> = [{ path: '/', priority: '1.0' }];
+/**
+ * İndekslenebilir sayfalar. Google <priority> ve <changefreq> alanlarını
+ * kullanmıyor; yalnızca doğru tutulan <lastmod> değerini dikkate alıyor.
+ */
+const pages: Array<{ path: string; lastmod: string }> = [
+	{ path: '/', lastmod: CONTENT_UPDATED },
+	{ path: '/hakkinda/', lastmod: CONTENT_UPDATED },
+	{ path: '/gizlilik/', lastmod: CONTENT_UPDATED }
+];
 
 export const GET: RequestHandler = async () => {
 	const urls = pages
 		.map(
 			(page) =>
-				`\t<url>\n\t\t<loc>${SITE_URL}${page.path}</loc>\n\t\t<priority>${page.priority}</priority>\n\t</url>`
+				`\t<url>\n\t\t<loc>${SITE_URL}${page.path}</loc>\n\t\t<lastmod>${page.lastmod}</lastmod>\n\t</url>`
 		)
 		.join('\n');
 

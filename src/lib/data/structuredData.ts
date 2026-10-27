@@ -16,6 +16,7 @@ export const OG_IMAGE_ALT = 'Şifre Oluşturucu logosu';
 
 export const GITHUB_URL = 'https://github.com/yavuzyazici/Sifre-Olusturucu';
 export const GITHUB_PROFILE_URL = 'https://github.com/yavuzyazici';
+export const GITHUB_ISSUES_URL = `${GITHUB_URL}/issues`;
 export const AUTHOR_NAME = 'Yavuz Selim Yazıcı';
 export const AUTHOR_TITLE = 'Yavuz Yazıcı';
 export const AUTHOR_URL = 'https://www.yavuzyazici.com';
