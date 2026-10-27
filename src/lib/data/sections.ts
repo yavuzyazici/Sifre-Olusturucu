@@ -13,74 +13,79 @@ export type ContentBlock = {
 	imageFirst: boolean;
 };
 
+const externalLink = (href: string, text: string) =>
+	`<a class="weight-600 italic hover-effect" href="${href}" target="_blank" rel="noopener noreferrer">${text}</a>`;
+
+export const NIST_URL = 'https://pages.nist.gov/800-63-4/sp800-63b.html';
+
 export const contentBlocks: ContentBlock[] = [
 	{
-		title: 'Şifre Uzunluğu: Hedeflerinizi Güvence Altına Alın',
+		title: 'Uzunluk: En Az 15 Karakter Hedefleyin',
 		paragraphsHtml: [
-			'Şifrenizin uzunluğu, güvenliğini artıran en önemli faktörlerden biridir. En az 10 karakter uzunluğunda olan şifreler, daha kısa şifrelere göre çok daha güvenlidir. Şifrenizi ne kadar uzun yaparsanız, kırılması o kadar zor olacaktır. Uzun şifreler, özellikle rastgele seçilmiş karakterlerle oluşturulduğunda, güvenliğinizi büyük ölçüde artırır.'
+			`Şifrenizin uzunluğu, gücünü belirleyen en önemli etkendir. Her ek karakter, deneme yanılma saldırısının taraması gereken olasılık sayısını katlayarak büyütür. Güncel ${externalLink(NIST_URL, 'NIST SP 800-63B-4')} rehberi, tek başına kullanılan şifreler için en az 15 karakter önerir; bu aracın varsayılan uzunluğu bu yüzden 18 karakterdir. E-posta ve şifre yöneticisi gibi kritik hesaplarda 20 karakter veya daha uzun şifreler kullanabilirsiniz.`
 		],
 		image: {
 			src: '/resimler/sifreni-uzun-tut.webp',
-			alt: 'Adam hedeflerini güvende tutmanın gururuyla işaretlediği hedefe bakıyor.'
+			alt: 'Hedef tahtasının önünde duran adam: uzun şifre hesabınızı korur'
 		},
 		imageFirst: false
 	},
 	{
 		title: 'Karmaşıklık: Harflerden Sayılara Her Şeyi Kullanın',
 		paragraphsHtml: [
-			'Karmaşık şifreler, hem büyük hem de küçük harfleri, rakamları ve sembolleri içermelidir. Bu çeşitlilik, şifrenizi tahmin etmeyi zorlaştırır. Basit kelimeler yerine, rastgele seçilmiş karakterleri kullanmak şifrenizin güvenliğini artırır. Örneğin, "P@ssw0rd123!" gibi bir şifre, sadece "password" kelimesine göre çok daha güvenlidir.'
+			'Büyük ve küçük harf, rakam ve sembol kullanmak, her karakterin alabileceği değer sayısını artırır: dört türün tamamı seçildiğinde bu araçtaki karakter havuzu 90 karakterdir. Ancak karmaşıklık yalnızca rastgele olduğunda işe yarar. "P@ssw0rd123!" gibi harf yerine sembol koyma hileleri saldırganların ilk denediği kalıplardır ve sızıntı listelerinde sıkça yer alır; gerçek güç uzunluk ve rastgelelikten gelir.'
 		],
 		image: {
 			src: '/resimler/karmasik-sifre-olustur.webp',
-			alt: 'Karmaşık Şifreyi Özetleyen Sözlük Tutan bir kadın resmi'
+			alt: 'Elinde karakter sözlüğü tutan kadın: farklı karakter türleri'
 		},
 		imageFirst: true
 	},
 	{
 		title: 'Benzersizlik: Her Hesap İçin Farklı Şifre Kullanın',
 		paragraphsHtml: [
-			'Her hesap için benzersiz şifreler kullanmak, güvenliğinizi artırmanın önemli bir yoludur. Bir şifre bir hesapta kırıldığında, diğer hesaplarınızın da tehlikeye girmemesi için her biri için farklı şifreler kullanmalısınız. Bu, özellikle aynı şifreyi birden fazla hesapta kullanma alışkanlığınız varsa, ciddi güvenlik risklerini azaltır.',
-			'Bu işlem hepimizin bildiği gibi bazen yönetmesi zor olabiliyor. Bu gibi durumlar için şifre yönetim uygulamaları kullanabilirsiniz. Örn: <a class="weight-600 italic hover-effect" href="https://passbolt.com" target="_blank" rel="noopener noreferrer">Passbolt</a>, <a class="weight-600 italic hover-effect" href="https://lastpass.com" target="_blank" rel="noopener noreferrer">Lastpass</a>, <a class="weight-600 italic hover-effect" href="https://bitwarden.com/" target="_blank" rel="noopener noreferrer">Bitwarden</a> vb.'
+			'Her hesap için ayrı şifre kullanmak, bir sitede yaşanan sızıntının diğer hesaplarınıza yayılmasını önler. Saldırganlar sızan e-posta ve şifre çiftlerini başka sitelerde otomatik olarak dener; aynı şifreyi birden fazla yerde kullanıyorsanız tek bir sızıntı tüm hesaplarınızı tehlikeye atar.',
+			`Onlarca farklı şifreyi akılda tutmak mümkün değil; bu yüzden bir şifre yöneticisi kullanın. Örn: ${externalLink('https://bitwarden.com/', 'Bitwarden')} (açık kaynak), ${externalLink('https://keepassxc.org/', 'KeePassXC')} (çevrimdışı, açık kaynak), ${externalLink('https://proton.me/pass', 'Proton Pass')} ya da tarayıcınızın ve işletim sisteminizin yerleşik şifre yöneticisi.`
 		],
 		image: {
 			src: '/resimler/her-hesaba-yeni-sifre-olustur.webp',
-			alt: 'Kullanıcı şifre oluşturduğu adetini simgeleyen sayılara bakıyor',
+			alt: 'Her hesap için ayrı şifreyi simgeleyen sayılara bakan kullanıcı',
 			title: 'Güvenlik İçin Her Hesaba Farklı Şifre Oluştur'
 		},
 		imageFirst: false
 	},
 	{
-		title: 'Anlaşılabilirlik: Şifrenizi Anlamlı Hale Getirin',
+		title: 'Hatırlanabilir Şifre: Parola Öbeği (Passphrase)',
 		paragraphsHtml: [
-			'Şifrenizin kolayca hatırlanabilir olmasına rağmen başkaları tarafından tahmin edilemeyecek şekilde olması önemlidir. Rastgele kelimeler veya anlamsız karakter dizileri yerine, anlamlı fakat tahmin edilmesi zor kelimeler kullanabilirsiniz. Örneğin, "BüyükElma3!" gibi bir şifre hem hatırlanabilir hem de güvenlidir.'
+			'Ezberlemeniz gereken birkaç şifre için (örneğin şifre yöneticisinin ana parolası veya bilgisayar girişi) rastgele seçilmiş 5–6 kelimeden oluşan bir parola öbeği kullanabilirsiniz. Önemli olan, kelimeleri sizin değil rastgele bir yöntemin seçmesidir: bilinen deyimler ve "Kelime + rakam + !" kalıbı tahmin edilmeye açıktır. Kelimeler birbiriyle ilgisiz ve rastgele seçildiğinde öbek hem hatırlanabilir hem de güçlü olur.'
 		],
 		image: {
 			src: '/resimler/anlasilabilir-sifre-olustur.webp',
-			alt: 'Genç elinde büyüteçle soru işaretleri anlamlandırmaya çalışıyor.',
-			title: 'Anlaşılabilir Şifre Oluşturmak Hatırlanabilir Kılar'
+			alt: 'Elindeki büyüteçle soru işaretlerini inceleyen genç',
+			title: 'Hatırlanabilir ve Güçlü Bir Parola Öbeği Oluştur'
 		},
 		imageFirst: true
 	},
 	{
-		title: 'Karmaşıklık: Farklı Karakter Tiplerini Kullanın',
+		title: 'Rastgelelik: Şifreyi Siz Değil, Üreteç Seçsin',
 		paragraphsHtml: [
-			'Şifrenizde büyük ve küçük harflerin yanı sıra rakamlar ve semboller kullanmak, güvenliğini artırmanın en etkili yollarından biridir. Karmaşık şifreler, kırılması çok daha zor olan şifrelerdir. Farklı karakter tiplerini kullanarak, şifrenizin güvenliğini maksimum seviyeye çıkarabilirsiniz.'
+			'İnsanlar rastgele seçtiklerini düşündüklerinde bile isimlere, tarihlere, klavye dizilerine ve kelime sonuna eklenen rakamlara yönelir. Saldırı araçları bu alışkanlıkları bildiği için önce onları dener. Bir şifre oluşturucu ise her karakteri eşit olasılıkla seçer; bu araç da bunun için tarayıcınızın kriptografik rastgele sayı üretecini kullanır.'
 		],
 		image: {
 			src: '/resimler/sifre-olustururken-karmasikliga-dikkat-et.webp',
-			alt: 'Kadın karmaşık olan şifreyi temsil eden nesneleri inceliyor.',
-			title: 'Şifre Oluştururken Karmaşıklığa Dikkat Et'
+			alt: 'Karmaşık şifreyi temsil eden nesneleri inceleyen kadın',
+			title: 'Şifreyi Rastgele Bir Üretece Seçtirin'
 		},
 		imageFirst: false
 	},
 	{
 		title: 'Güvenli Gezinme: İnternette Güvende Kalın',
 		paragraphsHtml: [
-			'Güçlü şifreler kullanmak, çevrimiçi hesaplarınızın güvenliğini sağlamak için sadece bir adımdır. Aynı zamanda güvenli bir internet bağlantısı kullanmak, iki faktörlü kimlik doğrulama gibi ek güvenlik önlemlerini kullanmak da önemlidir. İnternette güvenli bir şekilde gezinmek, çevrimiçi varlığınızı korumanın en etkili yollarından biridir.'
+			'Güçlü şifreler, çevrimiçi hesaplarınızı korumanın yalnızca bir adımıdır. Mümkün olan her hesapta iki adımlı doğrulamayı (2FA) açın; destekleyen sitelerde şifre yerine geçiş anahtarı (passkey) kullanın. Cihazlarınızı ve tarayıcınızı güncel tutmak ve şifrenizi yalnızca adres çubuğundan doğruladığınız sitelere girmek de oltalama saldırılarına karşı korur.'
 		],
 		image: {
 			src: '/resimler/sifre-olusturucu-ile-guvenli-gezin.webp',
-			alt: 'Adam Şifre Oluştur uygulamasını kullanmanın rahatlığıyla keyiflice internette surf yapıyor..',
+			alt: 'İnternette güvenle gezinen adam',
 			title: 'Şifre Oluşturucu Sayesinde Güvenli Şifrelere Sahip Ol'
 		},
 		imageFirst: true

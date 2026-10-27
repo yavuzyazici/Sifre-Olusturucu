@@ -298,21 +298,13 @@
 		class="mx-auto flex w-full max-w-[52rem] flex-col items-center px-4 text-center"
 		class:is-scrambling={scrambling}
 	>
-		<span class="hero-badge mb-6">Tarayıcında üretilir, hiçbir yere gönderilmez</span>
+		<span class="hero-badge mb-6">Tarayıcınızda üretilir, hiçbir yere gönderilmez</span>
 
 		<h1 class="text-primary mb-5 text-5xl font-bold max-[540px]:text-4xl">Şifre Oluşturucu</h1>
 
 		<p class="mb-10 text-lg text-[#343072] max-[540px]:text-base">
-			<strong>
-				<a
-					href="#sifre-olusturucu"
-					class="weight-600 hover-effect cursor-pointer text-lg font-bold"
-					onclick={() => refresh()}
-				>
-					Şifre Oluşturucu
-				</a>
-			</strong>
-			ile Hızlı ve Güvenli Şifreler Oluşturun. Hemen şifre oluşturmaya başla
+			<strong class="font-bold">Şifre Oluşturucu</strong> ile güçlü ve rastgele şifrenizi saniyeler
+			içinde oluşturun: uzunluğu ve karakter türlerini seçin, tek tıkla kopyalayın.
 		</p>
 
 		<div class="strength-{score} flex w-full flex-col items-center gap-5">
