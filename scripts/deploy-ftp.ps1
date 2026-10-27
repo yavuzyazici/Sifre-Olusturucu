@@ -10,6 +10,11 @@
 #   ... -SkipBuild       # npm run build adimini atlar
 #   ... -RemoteRoot ""   # FTP hesabi dogrudan web kokune aciliyorsa
 #   ... -SkipCertCheck   # sunucu sertifikasi alan adiyla eslesmiyorsa
+#   ... -FtpHost 1.2.3.4 # FTP sunucusu (IP ya da DNS-only kayit)
+#
+# Site Cloudflare arkasinda: proxy'li (turuncu bulut) adresler FTP'yi
+# iletmez. FtpHost, sunucunun gercek IP'si ya da Cloudflare'de "DNS only"
+# (gri bulut) olarak tanimli bir kayit olmalidir.
 #
 # Not: Dosyalar ASCII tutuldu; Windows PowerShell 5.1 BOM'suz UTF-8 dosyalardaki
 # Turkce karakterleri bozuk okur.
@@ -61,6 +66,16 @@ if ($DryRun) {
 	return
 }
 
+# Sifre sormadan once sunucu adresinin cozuldugunu dogrula.
+try {
+	$addresses = [System.Net.Dns]::GetHostAddresses($FtpHost)
+} catch {
+	Write-Host "FTP sunucusu bulunamadi: $FtpHost (DNS kaydi yok)." -ForegroundColor Red
+	Write-Host 'Sunucunun IP adresini -FtpHost ile verin ya da Cloudflare''de DNS-only bir ftp kaydi ekleyin.' -ForegroundColor Yellow
+	exit 6
+}
+Write-Host ("FTP sunucusu: {0} ({1})" -f $FtpHost, ($addresses -join ', ')) -ForegroundColor Cyan
+
 $credential = Get-Credential -Message "FTP hesabi ($FtpHost)"
 if ($null -eq $credential) { throw 'Kimlik bilgisi girilmedi.' }
 
@@ -75,6 +90,8 @@ $lines.Add('user = ' + (ConvertTo-CurlValue ($credential.UserName + ':' + $plain
 $lines.Add('ssl-reqd')
 $lines.Add('ftp-create-dirs')
 $lines.Add('show-error')
+# Ilk hatada dur: baglanti kurulamazsa ayni hata her dosya icin tekrarlanmasin.
+$lines.Add('fail-early')
 $lines.Add('silent')
 $lines.Add('connect-timeout = 20')
 $lines.Add('write-out = "%{response_code}  %{url}\n"')
