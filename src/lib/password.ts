@@ -79,11 +79,25 @@ export function generatePassword(length: number, sets: CharacterSets): string {
 	return password;
 }
 
-/** Şifre uzunluğuna göre 1–5 arası güvenlik puanı. */
-export function calculateSecurityScore(length: number): number {
-	if (length < 5) return 1;
-	if (length <= 7) return 2;
-	if (length <= 9) return 3;
-	if (length <= 11) return 4;
+/**
+ * Rastgele üretilen şifrenin entropisi (bit): uzunluk × log2(havuz boyutu).
+ * Her karakter havuzdan eşit olasılıkla seçildiği için bu değer, deneme
+ * yanılma saldırısının tarayacağı arama uzayının büyüklüğünü verir.
+ */
+export function calculateEntropy(length: number, sets: CharacterSets): number {
+	const poolSize = characterPool(sets).length;
+	return poolSize === 0 ? 0 : length * Math.log2(poolSize);
+}
+
+/**
+ * Entropiye göre 1–5 arası güvenlik puanı. Yalnızca uzunluğa bakmak yanıltıcı
+ * olurdu: 12 rakamlık şifre ~40 bit, dört türle 12 karakter ~78 bit taşır.
+ * Eşikler: 40 / 60 / 80 / 100 bit. (app.html'deki açılış betiğinde kopyası var.)
+ */
+export function calculateSecurityScore(entropy: number): number {
+	if (entropy < 40) return 1;
+	if (entropy < 60) return 2;
+	if (entropy < 80) return 3;
+	if (entropy < 100) return 4;
 	return 5;
 }

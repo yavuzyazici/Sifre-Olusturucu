@@ -8,6 +8,7 @@
 		MIN_LENGTH,
 		SCRAMBLE_POOL,
 		STRENGTH_LABELS,
+		calculateEntropy,
 		calculateSecurityScore,
 		generatePassword,
 		type CharacterSets
@@ -48,7 +49,8 @@
 	let displayed = $state(bootstrap?.password ?? '');
 	let scrambling = $state(false);
 
-	const score = $derived(calculateSecurityScore(length));
+	const entropy = $derived(calculateEntropy(length, sets));
+	const score = $derived(calculateSecurityScore(entropy));
 	const strengthLabel = $derived(STRENGTH_LABELS[score - 1]);
 
 	// --- Karıştırma ("kriptografi") animasyonu -------------------------------
@@ -382,8 +384,8 @@
 				</button>
 			</div>
 
-			<p class="strength-label" aria-live="polite">
-				Şifre gücü: {strengthLabel}
+			<p id="strength-label" class="strength-label" aria-live="polite">
+				Şifre gücü: {strengthLabel} · {Math.floor(entropy)} bit
 			</p>
 
 			<div class="flex w-full max-w-[23rem] items-center justify-center gap-4">

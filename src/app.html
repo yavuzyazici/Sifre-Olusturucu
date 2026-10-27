@@ -116,7 +116,10 @@
 						password += pool[buffer[0] % pool.length];
 					}
 
-					var score = length < 5 ? 1 : length <= 7 ? 2 : length <= 9 ? 3 : length <= 11 ? 4 : 5;
+					// Güç entropiye göre: uzunluk × log2(havuz boyutu), eşikler 40/60/80/100 bit
+					var bits = length * Math.log2(pool.length);
+					var score = bits < 40 ? 1 : bits < 60 ? 2 : bits < 80 ? 3 : bits < 100 ? 4 : 5;
+					var LABELS = ['Çok zayıf', 'Zayıf', 'Orta', 'Güçlü', 'Çok güçlü'];
 
 					window.__sifreOnyukleme = {
 						password: password,
@@ -134,6 +137,12 @@
 
 					var display = document.getElementById('password-length-display');
 					if (display) display.textContent = String(length);
+
+					var label = document.getElementById('strength-label');
+					if (label) {
+						label.textContent =
+							'Şifre gücü: ' + LABELS[score - 1] + ' · ' + Math.floor(bits) + ' bit';
+					}
 
 					var wrapper = document.getElementById('sifre-olusturucu');
 					if (wrapper && wrapper.parentElement) {
