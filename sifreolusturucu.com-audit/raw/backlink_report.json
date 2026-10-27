@@ -1,0 +1,582 @@
+{
+ "cc_data": {
+  "status": "success",
+  "data": {
+   "domain": "sifreolusturucu.com",
+   "in_crawl": true,
+   "in_rankings": false,
+   "pagerank": null,
+   "pagerank_rank": null,
+   "harmonic_centrality": null,
+   "harmonic_centrality_rank": null,
+   "n_hosts": null,
+   "note": "Domain found in CC crawl but below ranking threshold (too small/new for PageRank rankings)."
+  },
+  "error": null,
+  "metadata": {
+   "source": "commoncrawl",
+   "release": "cc-main-2026-jan-feb-mar",
+   "from_cache": false,
+   "timestamp": "2026-10-27T17:08:42Z",
+   "cached_at": 1793120922.5794683
+  }
+ },
+ "verify_data": {
+  "status": "success",
+  "data": {
+   "target_url": "https://www.sifreolusturucu.com/",
+   "summary": {
+    "total": 3,
+    "verified": 3,
+    "lost": 0,
+    "moved": 0,
+    "link_removed": 0,
+    "unverifiable_js": 0,
+    "exists": 0,
+    "error": 0
+   },
+   "results": [
+    {
+     "source_url": "https://www.yavuzyazici.com/",
+     "target_url": "https://www.sifreolusturucu.com/",
+     "status": "verified",
+     "http_status": 200,
+     "target_found": true,
+     "anchor_text": "Live Demo",
+     "rel_attributes": [
+      "noopener",
+      "noreferrer"
+     ],
+     "link_context": null,
+     "error": null,
+     "match_type": "exact_url"
+    },
+    {
+     "source_url": "https://github.com/yavuzyazici/Sifre-Olusturucu",
+     "target_url": "https://www.sifreolusturucu.com/",
+     "status": "verified",
+     "http_status": 200,
+     "target_found": true,
+     "anchor_text": "www.sifreolusturucu.com/",
+     "rel_attributes": [
+      "noopener",
+      "noreferrer",
+      "nofollow"
+     ],
+     "link_context": null,
+     "error": null,
+     "match_type": "exact_url"
+    },
+    {
+     "source_url": "https://github.com/yavuzyazici",
+     "target_url": "https://www.sifreolusturucu.com/",
+     "status": "verified",
+     "http_status": 200,
+     "target_found": true,
+     "anchor_text": "sifreolusturucu.com",
+     "rel_attributes": [
+      "nofollow"
+     ],
+     "link_context": null,
+     "error": null,
+     "match_type": "exact_url"
+    }
+   ]
+  },
+  "error": null,
+  "metadata": {
+   "source": "verify_crawler",
+   "head_only": false,
+   "timestamp": "2026-10-27T17:08:59Z"
+  }
+ },
+ "parsed_data": {
+  "title": "Şifre Oluşturucu, Güvenli ve Güvenilir Parola Oluştur",
+  "meta_description": "Şifre Oluşturucu uygulamamızı kullanarak en güçlü şifre oluşturun! Ücretsiz şifre oluşturucumuzla güvenli ve karmaşık şifre oluşturun.",
+  "meta_robots": "index, follow",
+  "canonical": "https://www.sifreolusturucu.com",
+  "h1": [
+   "Şifre Oluşturucu"
+  ],
+  "h2": [
+   "Bir parolayı güçlü yapan nedir?",
+   "Neden Güçlü Bir Şifre Kullanmalısınız?",
+   "Şifre Oluşturucu Sıkça Sorulan Sorular"
+  ],
+  "h3": [
+   "Şifre Uzunluğu: Hedeflerinizi Güvence Altına Alın",
+   "Karmaşıklık: Harflerden Sayılara Her Şeyi Kullanın",
+   "Benzersizlik: Her Hesap İçin Farklı Şifre Kullanın",
+   "Anlaşılabilirlik: Şifrenizi Anlamlı Hale Getirin",
+   "Karmaşıklık: Farklı Karakter Tiplerini Kullanın",
+   "Güvenli Gezinme: İnternette Güvende Kalın",
+   "8 Karakterli Şifre Nasıl Oluşturulur?",
+   "6 Karakterli Şifre Nasıl Oluşturulur?",
+   "En İyi Şifre Nasıl Oluşturulur?",
+   "Dünyanın En Zor Şifresi Nedir?",
+   "Şifre Nasıl Hazırlanır?",
+   "Güvenli Bir Şifre Nasıl Oluşturulur?",
+   "Şifre Oluşturucumuzu Kullanmak Güvenli mi?",
+   "Neden Bir Şifre Oluşturucu Kullanmalıyım?",
+   "Her Hesabım İçin Özgün Birer Şifre Kullanmam Gerekiyor mu?",
+   "En Kötü 10 Şifre Hangileridir?",
+   "En İyi Şifre Oluşturma Aracı Hangisidir?",
+   "Güçlü Bir Şifre İçin Gereklilikler Nelerdir?",
+   "Nasıl Rastgele Oluşturulmuş Bir Şifre Elde Edebilirim?",
+   "Şifre Oluşturucular Ele Geçirilebilir mi?",
+   "Şifreleri Depolamanın Güvenli Bir Yolu Var mı?",
+   "Bir Şifreyi Güvenli Yapan Nedir?"
+  ],
+  "images": [
+   {
+    "src": "https://www.sifreolusturucu.com/sifre-olusturucu.svg",
+    "alt": "Şifre Oluşturucu",
+    "width": "300",
+    "height": "48",
+    "loading": null,
+    "lazy_method": "none"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/sifreni-uzun-tut.webp",
+    "alt": "Adam hedeflerini güvende tutmanın gururuyla işaretlediği hedefe bakıyor.",
+    "width": "523",
+    "height": "326",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/karmasik-sifre-olustur.webp",
+    "alt": "Karmaşık Şifreyi Özetleyen Sözlük Tutan bir kadın resmi",
+    "width": "523",
+    "height": "326",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/her-hesaba-yeni-sifre-olustur.webp",
+    "alt": "Kullanıcı şifre oluşturduğu adetini simgeleyen sayılara bakıyor",
+    "width": "523",
+    "height": "326",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/anlasilabilir-sifre-olustur.webp",
+    "alt": "Genç elinde büyüteçle soru işaretleri anlamlandırmaya çalışıyor.",
+    "width": "523",
+    "height": "326",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/sifre-olustururken-karmasikliga-dikkat-et.webp",
+    "alt": "Kadın karmaşık olan şifreyi temsil eden nesneleri inceliyor.",
+    "width": "523",
+    "height": "326",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/sifre-olusturucu-ile-guvenli-gezin.webp",
+    "alt": "Adam Şifre Oluştur uygulamasını kullanmanın rahatlığıyla keyiflice internette surf yapıyor..",
+    "width": "523",
+    "height": "326",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   },
+   {
+    "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+    "alt": "",
+    "width": "24",
+    "height": "24",
+    "loading": "lazy",
+    "lazy_method": "native"
+   }
+  ],
+  "links": {
+   "internal": [
+    {
+     "href": "https://www.sifreolusturucu.com/",
+     "text": "",
+     "rel": []
+    },
+    {
+     "href": "https://www.sifreolusturucu.com/",
+     "text": "©2026 sifreolusturucu.com Tüm hakları saklıdır.",
+     "rel": []
+    }
+   ],
+   "external": [
+    {
+     "href": "https://passbolt.com",
+     "text": "Passbolt",
+     "rel": [
+      "noopener",
+      "noreferrer"
+     ]
+    },
+    {
+     "href": "https://lastpass.com",
+     "text": "Lastpass",
+     "rel": [
+      "noopener",
+      "noreferrer"
+     ]
+    },
+    {
+     "href": "https://bitwarden.com/",
+     "text": "Bitwarden",
+     "rel": [
+      "noopener",
+      "noreferrer"
+     ]
+    },
+    {
+     "href": "https://www.yavuzyazici.com",
+     "text": "Yavuz Selim Yazıcı",
+     "rel": [
+      "noopener"
+     ]
+    },
+    {
+     "href": "https://github.com/yavuzyazici/Sifre-Olusturucu",
+     "text": "GitHub",
+     "rel": [
+      "noopener"
+     ]
+    }
+   ]
+  },
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Şifre Oluşturucu",
+    "operatingSystem": "All",
+    "applicationCategory": "Utility",
+    "offers": {
+     "@type": "Offer",
+     "price": "0.00",
+     "priceCurrency": "USD"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Şifre Oluşturucu",
+    "description": "Rastgele Şifre Oluşturucu, çevrimiçi hesaplarınızı güvende tutmak için güçlü ve güvenli şifreler oluşturun.",
+    "author": {
+     "@type": "Person",
+     "name": "Yavuz Selim Yazıcı",
+     "url": "https://www.yavuzyazici.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Şifre Oluşturucu"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Şifre Oluşturucu",
+    "url": "https://www.sifreolusturucu.com",
+    "logo": "https://www.sifreolusturucu.com/sifre-olusturucu.svg",
+    "sameAs": [
+     "https://github.com/yavuzyazici/Sifre-Olusturucu",
+     "https://www.yavuzyazici.com"
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "8 Karakterli Şifre Nasıl Oluşturulur?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "8 karakterli bir şifre oluşturmak için, büyük ve küçük harfler, rakamlar ve semboller kullanarak rastgele bir kombinasyon oluşturabilirsiniz. Örnek: \"A1b@C2d#\""
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "6 Karakterli Şifre Nasıl Oluşturulur?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "6 karakterli bir şifre oluşturmak için, büyük ve küçük harfler ile rakamları kullanarak karmaşık bir kombinasyon oluşturabilirsiniz. Örnek: \"A1b2C3\""
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "En İyi Şifre Nasıl Oluşturulur?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "En iyi şifreler uzun, karmaşık ve benzersizdir. Büyük ve küçük harfler, rakamlar ve semboller içermelidir. Ayrıca, her hesap için farklı şifreler kullanmanız önerilir. Şifre Oluşturucumuzu kullanarak hemen şimdi üretime başlayabilirsiniz."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dünyanın En Zor Şifresi Nedir?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dünyanın en zor şifresi, uzun, rastgele ve tahmin edilmesi imkansız bir kombinasyon olmalıdır. Örneğin, 16 karakterden oluşan ve büyük/küçük harfler, rakamlar ve semboller içeren bir şifre çok güçlü kabul edilir. Örnek: \"G4t$!k1p&L9m^7sW\""
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Şifre Nasıl Hazırlanır?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Şifre hazırlarken, büyük ve küçük harfler, rakamlar ve semboller kullanarak karmaşık bir kombinasyon oluşturun. Şifrenizin tahmin edilmesi zor ve en az 8-10 karakter uzunluğunda olması önemlidir."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Güvenli Bir Şifre Nasıl Oluşturulur?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Güvenli bir şifre oluşturmak için, en az 10 karakter uzunluğunda, büyük ve küçük harfler, rakamlar ve semboller içeren rastgele bir kombinasyon oluşturun. Şifrenizi sık sık değiştirin ve her hesap için benzersiz şifreler kullanın."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Şifre Oluşturucumuzu Kullanmak Güvenli mi?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Evet, şifre oluşturucumuzu kullanmak tamamen güvenlidir. Oluşturulan şifreler yalnızca sizin tarafınızdan görülebilir ve güvenliğiniz için kaydedilmez."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Neden Bir Şifre Oluşturucu Kullanmalıyım?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Bir şifre oluşturucu, tahmin edilmesi zor ve güvenli şifreler oluşturmanıza yardımcı olur. Bu, çevrimiçi hesaplarınızın güvenliğini artırır ve veri ihlallerine karşı korunmanızı sağlar."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Her Hesabım İçin Özgün Birer Şifre Kullanmam Gerekiyor mu?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Evet, her hesabınız için benzersiz şifreler kullanmanız önemlidir. Bu, bir hesabınızın güvenliği ihlal edilse bile diğer hesaplarınızın güvende kalmasını sağlar."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "En Kötü 10 Şifre Hangileridir?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "En kötü şifreler genellikle tahmin edilmesi kolay olanlardır. Örnekler: \"123456\", \"password\", \"12345678\", \"qwerty\", \"abc123\", \"111111\", \"letmein\", \"monkey\", \"1234\", \"passw0rd\"."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "En İyi Şifre Oluşturma Aracı Hangisidir?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "En iyi şifre oluşturma aracı, güvenli ve rastgele şifreler oluşturabilen bir araçtır. Şifre oluşturucumuz, bu gereksinimleri karşılamakta ve kullanıcı dostu bir deneyim sunmaktadır."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Güçlü Bir Şifre İçin Gereklilikler Nelerdir?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Güçlü bir şifre, en az 10 karakter uzunluğunda olmalı, büyük ve küçük harfler, rakamlar ve semboller içermelidir. Şifreler ayrıca her hesap için benzersiz olmalıdır."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Nasıl Rastgele Oluşturulmuş Bir Şifre Elde Edebilirim?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Şifre oluşturucumuz, rastgele karakterler kullanarak güvenli şifreler oluşturur. Tek yapmanız gereken, istediğiniz şifre uzunluğunu ve karakter türlerini seçmek."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Şifre Oluşturucular Ele Geçirilebilir mi?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Güvenli şifre oluşturucular, çevrimiçi olarak şifrelerinizi kaydetmez ve yalnızca sizin tarafınızdan görülebilir. Bu, ele geçirilme riskini minimize eder."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Şifreleri Depolamanın Güvenli Bir Yolu Var mı?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Evet, şifre yöneticileri, şifrelerinizi güvenli bir şekilde saklamak için mükemmel bir yoldur. Bu araçlar, tüm şifrelerinizi şifrelenmiş bir biçimde saklar ve yalnızca ana şifrenizle erişilebilir kılar."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Bir Şifreyi Güvenli Yapan Nedir?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Güvenli bir şifre, uzun, karmaşık ve tahmin edilmesi zor olmalıdır. Büyük ve küçük harfler, rakamlar ve semboller içermeli ve her hesap için benzersiz olmalıdır."
+      }
+     }
+    ]
+   }
+  ],
+  "open_graph": {
+   "og:title": "Şifre Oluşturucu, Güvenli ve Güvenilir Parola Oluştur",
+   "og:description": "Şifre Oluşturucu uygulamamızı kullanarak en güçlü şifre oluşturun! Ücretsiz şifre oluşturucumuzla güvenli ve karmaşık şifre oluşturun.",
+   "og:image": "https://www.sifreolusturucu.com/resimler/sifre-olusturucu-og.png",
+   "og:url": "https://www.sifreolusturucu.com",
+   "og:type": "website",
+   "og:locale": "tr_TR"
+  },
+  "twitter_card": {
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Şifre Oluşturucu, Güvenli ve Güvenilir Parola Oluştur",
+   "twitter:description": "Şifre Oluşturucu uygulamamızı kullanarak en güçlü şifre oluşturun! Ücretsiz şifre oluşturucumuzla güvenli ve karmaşık şifre oluşturun.",
+   "twitter:image": "https://www.sifreolusturucu.com/resimler/sifre-olusturucu-og.png"
+  },
+  "word_count": 850,
+  "hreflang": []
+ },
+ "scoring_factors": {
+  "total_factors": 7,
+  "factors_with_data": 0,
+  "score": null
+ },
+ "findings": [
+  {
+   "title": "Backlink Health Score",
+   "source": "not-assessed",
+   "status": "INSUFFICIENT DATA"
+  },
+  {
+   "title": "Referring domain count",
+   "source": "not-assessed"
+  },
+  {
+   "title": "Verified inbound links (self-owned)",
+   "source": "verify",
+   "count": 3
+  }
+ ]
+}

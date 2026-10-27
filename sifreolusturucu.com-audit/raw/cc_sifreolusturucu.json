@@ -1,0 +1,22 @@
+{
+  "status": "success",
+  "data": {
+    "domain": "sifreolusturucu.com",
+    "in_crawl": true,
+    "in_rankings": false,
+    "pagerank": null,
+    "pagerank_rank": null,
+    "harmonic_centrality": null,
+    "harmonic_centrality_rank": null,
+    "n_hosts": null,
+    "note": "Domain found in CC crawl but below ranking threshold (too small/new for PageRank rankings)."
+  },
+  "error": null,
+  "metadata": {
+    "source": "commoncrawl",
+    "release": "cc-main-2026-jan-feb-mar",
+    "from_cache": false,
+    "timestamp": "2026-10-27T17:08:42Z",
+    "cached_at": 1793120922.5794683
+  }
+}

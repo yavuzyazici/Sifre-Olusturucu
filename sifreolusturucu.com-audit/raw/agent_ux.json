@@ -1,0 +1,29 @@
+{
+  "url": "https://www.sifreolusturucu.com/",
+  "status_code": 200,
+  "render_error": null,
+  "html_findings": {
+    "real_buttons": 20,
+    "real_anchors": 8,
+    "div_onclick_widgets": 0,
+    "semantic_landmarks": 7,
+    "inputs_without_aria": 0,
+    "inputs_without_label": 2
+  },
+  "a11y_findings": {
+    "tree_present": true,
+    "total_nodes": 420,
+    "interactive_nodes": 33,
+    "role_button": 20,
+    "role_link": 8,
+    "role_generic": 31,
+    "unnamed_interactive": 0
+  },
+  "score": 92,
+  "score_status": "complete",
+  "partial": false,
+  "partial_reasons": [],
+  "issues": [
+    "2 input(s) without label[for] (-8)"
+  ]
+}

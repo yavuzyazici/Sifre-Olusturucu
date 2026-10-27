@@ -1,0 +1,468 @@
+{
+  "title": "\u015eifre Olu\u015fturucu, G\u00fcvenli ve G\u00fcvenilir Parola Olu\u015ftur",
+  "meta_description": "\u015eifre Olu\u015fturucu uygulamam\u0131z\u0131 kullanarak en g\u00fc\u00e7l\u00fc \u015fifre olu\u015fturun! \u00dccretsiz \u015fifre olu\u015fturucumuzla g\u00fcvenli ve karma\u015f\u0131k \u015fifre olu\u015fturun.",
+  "meta_robots": "index, follow",
+  "canonical": "https://www.sifreolusturucu.com",
+  "h1": [
+    "\u015eifre Olu\u015fturucu"
+  ],
+  "h2": [
+    "Bir parolay\u0131 g\u00fc\u00e7l\u00fc yapan nedir?",
+    "Neden G\u00fc\u00e7l\u00fc Bir \u015eifre Kullanmal\u0131s\u0131n\u0131z?",
+    "\u015eifre Olu\u015fturucu S\u0131k\u00e7a Sorulan Sorular"
+  ],
+  "h3": [
+    "\u015eifre Uzunlu\u011fu: Hedeflerinizi G\u00fcvence Alt\u0131na Al\u0131n",
+    "Karma\u015f\u0131kl\u0131k: Harflerden Say\u0131lara Her \u015eeyi Kullan\u0131n",
+    "Benzersizlik: Her Hesap \u0130\u00e7in Farkl\u0131 \u015eifre Kullan\u0131n",
+    "Anla\u015f\u0131labilirlik: \u015eifrenizi Anlaml\u0131 Hale Getirin",
+    "Karma\u015f\u0131kl\u0131k: Farkl\u0131 Karakter Tiplerini Kullan\u0131n",
+    "G\u00fcvenli Gezinme: \u0130nternette G\u00fcvende Kal\u0131n",
+    "8 Karakterli \u015eifre Nas\u0131l Olu\u015fturulur?",
+    "6 Karakterli \u015eifre Nas\u0131l Olu\u015fturulur?",
+    "En \u0130yi \u015eifre Nas\u0131l Olu\u015fturulur?",
+    "D\u00fcnyan\u0131n En Zor \u015eifresi Nedir?",
+    "\u015eifre Nas\u0131l Haz\u0131rlan\u0131r?",
+    "G\u00fcvenli Bir \u015eifre Nas\u0131l Olu\u015fturulur?",
+    "\u015eifre Olu\u015fturucumuzu Kullanmak G\u00fcvenli mi?",
+    "Neden Bir \u015eifre Olu\u015fturucu Kullanmal\u0131y\u0131m?",
+    "Her Hesab\u0131m \u0130\u00e7in \u00d6zg\u00fcn Birer \u015eifre Kullanmam Gerekiyor mu?",
+    "En K\u00f6t\u00fc 10 \u015eifre Hangileridir?",
+    "En \u0130yi \u015eifre Olu\u015fturma Arac\u0131 Hangisidir?",
+    "G\u00fc\u00e7l\u00fc Bir \u015eifre \u0130\u00e7in Gereklilikler Nelerdir?",
+    "Nas\u0131l Rastgele Olu\u015fturulmu\u015f Bir \u015eifre Elde Edebilirim?",
+    "\u015eifre Olu\u015fturucular Ele Ge\u00e7irilebilir mi?",
+    "\u015eifreleri Depolaman\u0131n G\u00fcvenli Bir Yolu Var m\u0131?",
+    "Bir \u015eifreyi G\u00fcvenli Yapan Nedir?"
+  ],
+  "images": [
+    {
+      "src": "https://www.sifreolusturucu.com/sifre-olusturucu.svg",
+      "alt": "\u015eifre Olu\u015fturucu",
+      "width": "300",
+      "height": "48",
+      "loading": null,
+      "lazy_method": "none"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/sifreni-uzun-tut.webp",
+      "alt": "Adam hedeflerini g\u00fcvende tutman\u0131n gururuyla i\u015faretledi\u011fi hedefe bak\u0131yor.",
+      "width": "523",
+      "height": "326",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/karmasik-sifre-olustur.webp",
+      "alt": "Karma\u015f\u0131k \u015eifreyi \u00d6zetleyen S\u00f6zl\u00fck Tutan bir kad\u0131n resmi",
+      "width": "523",
+      "height": "326",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/her-hesaba-yeni-sifre-olustur.webp",
+      "alt": "Kullan\u0131c\u0131 \u015fifre olu\u015fturdu\u011fu adetini simgeleyen say\u0131lara bak\u0131yor",
+      "width": "523",
+      "height": "326",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/anlasilabilir-sifre-olustur.webp",
+      "alt": "Gen\u00e7 elinde b\u00fcy\u00fcte\u00e7le soru i\u015faretleri anlamland\u0131rmaya \u00e7al\u0131\u015f\u0131yor.",
+      "width": "523",
+      "height": "326",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/sifre-olustururken-karmasikliga-dikkat-et.webp",
+      "alt": "Kad\u0131n karma\u015f\u0131k olan \u015fifreyi temsil eden nesneleri inceliyor.",
+      "width": "523",
+      "height": "326",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/sifre-olusturucu-ile-guvenli-gezin.webp",
+      "alt": "Adam \u015eifre Olu\u015ftur uygulamas\u0131n\u0131 kullanman\u0131n rahatl\u0131\u011f\u0131yla keyiflice internette surf yap\u0131yor..",
+      "width": "523",
+      "height": "326",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    },
+    {
+      "src": "https://www.sifreolusturucu.com/resimler/arrow-down.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": "lazy",
+      "lazy_method": "native"
+    }
+  ],
+  "links": {
+    "internal": [
+      {
+        "href": "https://www.sifreolusturucu.com/",
+        "text": "",
+        "rel": []
+      },
+      {
+        "href": "https://www.sifreolusturucu.com/",
+        "text": "\u00a92026 sifreolusturucu.com T\u00fcm haklar\u0131 sakl\u0131d\u0131r.",
+        "rel": []
+      }
+    ],
+    "external": [
+      {
+        "href": "https://passbolt.com",
+        "text": "Passbolt",
+        "rel": [
+          "noopener",
+          "noreferrer"
+        ]
+      },
+      {
+        "href": "https://lastpass.com",
+        "text": "Lastpass",
+        "rel": [
+          "noopener",
+          "noreferrer"
+        ]
+      },
+      {
+        "href": "https://bitwarden.com/",
+        "text": "Bitwarden",
+        "rel": [
+          "noopener",
+          "noreferrer"
+        ]
+      },
+      {
+        "href": "https://www.yavuzyazici.com",
+        "text": "Yavuz Selim Yaz\u0131c\u0131",
+        "rel": [
+          "noopener"
+        ]
+      },
+      {
+        "href": "https://github.com/yavuzyazici/Sifre-Olusturucu",
+        "text": "GitHub",
+        "rel": [
+          "noopener"
+        ]
+      }
+    ]
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "\u015eifre Olu\u015fturucu",
+      "operatingSystem": "All",
+      "applicationCategory": "Utility",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "\u015eifre Olu\u015fturucu",
+      "description": "Rastgele \u015eifre Olu\u015fturucu, \u00e7evrimi\u00e7i hesaplar\u0131n\u0131z\u0131 g\u00fcvende tutmak i\u00e7in g\u00fc\u00e7l\u00fc ve g\u00fcvenli \u015fifreler olu\u015fturun.",
+      "author": {
+        "@type": "Person",
+        "name": "Yavuz Selim Yaz\u0131c\u0131",
+        "url": "https://www.yavuzyazici.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "\u015eifre Olu\u015fturucu"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "\u015eifre Olu\u015fturucu",
+      "url": "https://www.sifreolusturucu.com",
+      "logo": "https://www.sifreolusturucu.com/sifre-olusturucu.svg",
+      "sameAs": [
+        "https://github.com/yavuzyazici/Sifre-Olusturucu",
+        "https://www.yavuzyazici.com"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "8 Karakterli \u015eifre Nas\u0131l Olu\u015fturulur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "8 karakterli bir \u015fifre olu\u015fturmak i\u00e7in, b\u00fcy\u00fck ve k\u00fc\u00e7\u00fck harfler, rakamlar ve semboller kullanarak rastgele bir kombinasyon olu\u015fturabilirsiniz. \u00d6rnek: \"A1b@C2d#\""
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "6 Karakterli \u015eifre Nas\u0131l Olu\u015fturulur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "6 karakterli bir \u015fifre olu\u015fturmak i\u00e7in, b\u00fcy\u00fck ve k\u00fc\u00e7\u00fck harfler ile rakamlar\u0131 kullanarak karma\u015f\u0131k bir kombinasyon olu\u015fturabilirsiniz. \u00d6rnek: \"A1b2C3\""
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "En \u0130yi \u015eifre Nas\u0131l Olu\u015fturulur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En iyi \u015fifreler uzun, karma\u015f\u0131k ve benzersizdir. B\u00fcy\u00fck ve k\u00fc\u00e7\u00fck harfler, rakamlar ve semboller i\u00e7ermelidir. Ayr\u0131ca, her hesap i\u00e7in farkl\u0131 \u015fifreler kullanman\u0131z \u00f6nerilir. \u015eifre Olu\u015fturucumuzu kullanarak hemen \u015fimdi \u00fcretime ba\u015flayabilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "D\u00fcnyan\u0131n En Zor \u015eifresi Nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "D\u00fcnyan\u0131n en zor \u015fifresi, uzun, rastgele ve tahmin edilmesi imkans\u0131z bir kombinasyon olmal\u0131d\u0131r. \u00d6rne\u011fin, 16 karakterden olu\u015fan ve b\u00fcy\u00fck/k\u00fc\u00e7\u00fck harfler, rakamlar ve semboller i\u00e7eren bir \u015fifre \u00e7ok g\u00fc\u00e7l\u00fc kabul edilir. \u00d6rnek: \"G4t$!k1p&L9m^7sW\""
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\u015eifre Nas\u0131l Haz\u0131rlan\u0131r?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\u015eifre haz\u0131rlarken, b\u00fcy\u00fck ve k\u00fc\u00e7\u00fck harfler, rakamlar ve semboller kullanarak karma\u015f\u0131k bir kombinasyon olu\u015fturun. \u015eifrenizin tahmin edilmesi zor ve en az 8-10 karakter uzunlu\u011funda olmas\u0131 \u00f6nemlidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "G\u00fcvenli Bir \u015eifre Nas\u0131l Olu\u015fturulur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "G\u00fcvenli bir \u015fifre olu\u015fturmak i\u00e7in, en az 10 karakter uzunlu\u011funda, b\u00fcy\u00fck ve k\u00fc\u00e7\u00fck harfler, rakamlar ve semboller i\u00e7eren rastgele bir kombinasyon olu\u015fturun. \u015eifrenizi s\u0131k s\u0131k de\u011fi\u015ftirin ve her hesap i\u00e7in benzersiz \u015fifreler kullan\u0131n."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\u015eifre Olu\u015fturucumuzu Kullanmak G\u00fcvenli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet, \u015fifre olu\u015fturucumuzu kullanmak tamamen g\u00fcvenlidir. Olu\u015fturulan \u015fifreler yaln\u0131zca sizin taraf\u0131n\u0131zdan g\u00f6r\u00fclebilir ve g\u00fcvenli\u011finiz i\u00e7in kaydedilmez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Neden Bir \u015eifre Olu\u015fturucu Kullanmal\u0131y\u0131m?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bir \u015fifre olu\u015fturucu, tahmin edilmesi zor ve g\u00fcvenli \u015fifreler olu\u015fturman\u0131za yard\u0131mc\u0131 olur. Bu, \u00e7evrimi\u00e7i hesaplar\u0131n\u0131z\u0131n g\u00fcvenli\u011fini art\u0131r\u0131r ve veri ihlallerine kar\u015f\u0131 korunman\u0131z\u0131 sa\u011flar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Her Hesab\u0131m \u0130\u00e7in \u00d6zg\u00fcn Birer \u015eifre Kullanmam Gerekiyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet, her hesab\u0131n\u0131z i\u00e7in benzersiz \u015fifreler kullanman\u0131z \u00f6nemlidir. Bu, bir hesab\u0131n\u0131z\u0131n g\u00fcvenli\u011fi ihlal edilse bile di\u011fer hesaplar\u0131n\u0131z\u0131n g\u00fcvende kalmas\u0131n\u0131 sa\u011flar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "En K\u00f6t\u00fc 10 \u015eifre Hangileridir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En k\u00f6t\u00fc \u015fifreler genellikle tahmin edilmesi kolay olanlard\u0131r. \u00d6rnekler: \"123456\", \"password\", \"12345678\", \"qwerty\", \"abc123\", \"111111\", \"letmein\", \"monkey\", \"1234\", \"passw0rd\"."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "En \u0130yi \u015eifre Olu\u015fturma Arac\u0131 Hangisidir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En iyi \u015fifre olu\u015fturma arac\u0131, g\u00fcvenli ve rastgele \u015fifreler olu\u015fturabilen bir ara\u00e7t\u0131r. \u015eifre olu\u015fturucumuz, bu gereksinimleri kar\u015f\u0131lamakta ve kullan\u0131c\u0131 dostu bir deneyim sunmaktad\u0131r."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "G\u00fc\u00e7l\u00fc Bir \u015eifre \u0130\u00e7in Gereklilikler Nelerdir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "G\u00fc\u00e7l\u00fc bir \u015fifre, en az 10 karakter uzunlu\u011funda olmal\u0131, b\u00fcy\u00fck ve k\u00fc\u00e7\u00fck harfler, rakamlar ve semboller i\u00e7ermelidir. \u015eifreler ayr\u0131ca her hesap i\u00e7in benzersiz olmal\u0131d\u0131r."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nas\u0131l Rastgele Olu\u015fturulmu\u015f Bir \u015eifre Elde Edebilirim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\u015eifre olu\u015fturucumuz, rastgele karakterler kullanarak g\u00fcvenli \u015fifreler olu\u015fturur. Tek yapman\u0131z gereken, istedi\u011finiz \u015fifre uzunlu\u011funu ve karakter t\u00fcrlerini se\u00e7mek."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\u015eifre Olu\u015fturucular Ele Ge\u00e7irilebilir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "G\u00fcvenli \u015fifre olu\u015fturucular, \u00e7evrimi\u00e7i olarak \u015fifrelerinizi kaydetmez ve yaln\u0131zca sizin taraf\u0131n\u0131zdan g\u00f6r\u00fclebilir. Bu, ele ge\u00e7irilme riskini minimize eder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\u015eifreleri Depolaman\u0131n G\u00fcvenli Bir Yolu Var m\u0131?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet, \u015fifre y\u00f6neticileri, \u015fifrelerinizi g\u00fcvenli bir \u015fekilde saklamak i\u00e7in m\u00fckemmel bir yoldur. Bu ara\u00e7lar, t\u00fcm \u015fifrelerinizi \u015fifrelenmi\u015f bir bi\u00e7imde saklar ve yaln\u0131zca ana \u015fifrenizle eri\u015filebilir k\u0131lar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir \u015eifreyi G\u00fcvenli Yapan Nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "G\u00fcvenli bir \u015fifre, uzun, karma\u015f\u0131k ve tahmin edilmesi zor olmal\u0131d\u0131r. B\u00fcy\u00fck ve k\u00fc\u00e7\u00fck harfler, rakamlar ve semboller i\u00e7ermeli ve her hesap i\u00e7in benzersiz olmal\u0131d\u0131r."
+          }
+        }
+      ]
+    }
+  ],
+  "open_graph": {
+    "og:title": "\u015eifre Olu\u015fturucu, G\u00fcvenli ve G\u00fcvenilir Parola Olu\u015ftur",
+    "og:description": "\u015eifre Olu\u015fturucu uygulamam\u0131z\u0131 kullanarak en g\u00fc\u00e7l\u00fc \u015fifre olu\u015fturun! \u00dccretsiz \u015fifre olu\u015fturucumuzla g\u00fcvenli ve karma\u015f\u0131k \u015fifre olu\u015fturun.",
+    "og:image": "https://www.sifreolusturucu.com/resimler/sifre-olusturucu-og.png",
+    "og:url": "https://www.sifreolusturucu.com",
+    "og:type": "website",
+    "og:locale": "tr_TR"
+  },
+  "twitter_card": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "\u015eifre Olu\u015fturucu, G\u00fcvenli ve G\u00fcvenilir Parola Olu\u015ftur",
+    "twitter:description": "\u015eifre Olu\u015fturucu uygulamam\u0131z\u0131 kullanarak en g\u00fc\u00e7l\u00fc \u015fifre olu\u015fturun! \u00dccretsiz \u015fifre olu\u015fturucumuzla g\u00fcvenli ve karma\u015f\u0131k \u015fifre olu\u015fturun.",
+    "twitter:image": "https://www.sifreolusturucu.com/resimler/sifre-olusturucu-og.png"
+  },
+  "word_count": 850,
+  "hreflang": []
+}
