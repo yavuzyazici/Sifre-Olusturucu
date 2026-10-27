@@ -425,7 +425,7 @@
 							type="checkbox"
 							class="checkbox"
 							name={option.key}
-							aria-label={option.description}
+							aria-label="{option.label} ({option.description})"
 							checked={sets[option.key]}
 							onchange={(event) => toggleSet(option.key, event.currentTarget)}
 						/>

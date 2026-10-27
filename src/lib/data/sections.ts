@@ -6,6 +6,9 @@ export type ContentBlock = {
 	paragraphsHtml: string[];
 	image: {
 		src: string;
+		/** Görselin gerçek piksel boyutları: tarayıcı yerini doğru en-boy oranıyla ayırır (CLS). */
+		width: number;
+		height: number;
 		alt: string;
 		title?: string;
 	};
@@ -26,6 +29,8 @@ export const contentBlocks: ContentBlock[] = [
 		],
 		image: {
 			src: '/resimler/sifreni-uzun-tut.webp',
+			width: 523,
+			height: 326,
 			alt: 'Hedef tahtasının önünde duran adam: uzun şifre hesabınızı korur'
 		},
 		imageFirst: false
@@ -37,6 +42,8 @@ export const contentBlocks: ContentBlock[] = [
 		],
 		image: {
 			src: '/resimler/karmasik-sifre-olustur.webp',
+			width: 523,
+			height: 296,
 			alt: 'Elinde karakter sözlüğü tutan kadın: farklı karakter türleri'
 		},
 		imageFirst: true
@@ -49,6 +56,8 @@ export const contentBlocks: ContentBlock[] = [
 		],
 		image: {
 			src: '/resimler/her-hesaba-yeni-sifre-olustur.webp',
+			width: 523,
+			height: 311,
 			alt: 'Her hesap için ayrı şifreyi simgeleyen sayılara bakan kullanıcı',
 			title: 'Güvenlik İçin Her Hesaba Farklı Şifre Oluştur'
 		},
@@ -61,6 +70,8 @@ export const contentBlocks: ContentBlock[] = [
 		],
 		image: {
 			src: '/resimler/anlasilabilir-sifre-olustur.webp',
+			width: 523,
+			height: 368,
 			alt: 'Elindeki büyüteçle soru işaretlerini inceleyen genç',
 			title: 'Hatırlanabilir ve Güçlü Bir Parola Öbeği Oluştur'
 		},
@@ -73,6 +84,8 @@ export const contentBlocks: ContentBlock[] = [
 		],
 		image: {
 			src: '/resimler/sifre-olustururken-karmasikliga-dikkat-et.webp',
+			width: 523,
+			height: 315,
 			alt: 'Karmaşık şifreyi temsil eden nesneleri inceleyen kadın',
 			title: 'Şifreyi Rastgele Bir Üretece Seçtirin'
 		},
@@ -85,6 +98,8 @@ export const contentBlocks: ContentBlock[] = [
 		],
 		image: {
 			src: '/resimler/sifre-olusturucu-ile-guvenli-gezin.webp',
+			width: 523,
+			height: 302,
 			alt: 'İnternette güvenle gezinen adam',
 			title: 'Şifre Oluşturucu Sayesinde Güvenli Şifrelere Sahip Ol'
 		},

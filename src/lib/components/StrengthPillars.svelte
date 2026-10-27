@@ -3,7 +3,7 @@
 	İkonlar satır içi SVG olarak duruyor; group-hover ile renk değiştirdikleri
 	için harici dosyaya taşınamıyorlar.
 -->
-<div class="flex w-full items-center justify-between gap-8 px-[295px] max-[1024px]:px-0">
+<div class="flex w-full items-center justify-between gap-8 px-[295px] max-[1024px]:px-0 max-[540px]:gap-2 max-[540px]:px-4">
 	<div class="group flex transform flex-col items-center transition duration-300">
 		<div
 			class="bg-bg-card-hover group-hover:bg-bg-primary mb-4 rounded-2xl p-3 transition-all duration-300 ease-linear group-hover:-mt-3 group-hover:scale-110 group-hover:shadow-[0px_0px_2px_5px_rgba(0,0,0,0.03)]"
@@ -31,7 +31,7 @@
 			</svg>
 		</div>
 		<span
-			class="group-hover:text-text-primary text-center text-lg font-semibold transition-all duration-300 ease-linear group-hover:scale-110"
+			class="group-hover:text-text-primary text-center text-lg font-semibold transition-all duration-300 ease-linear group-hover:scale-110 max-[540px]:text-base"
 		>
 			Uzunluk
 		</span>
@@ -63,7 +63,7 @@
 			</svg>
 		</div>
 		<span
-			class="group-hover:text-text-primary text-center text-lg font-semibold transition-all duration-300 ease-linear group-hover:scale-110"
+			class="group-hover:text-text-primary text-center text-lg font-semibold transition-all duration-300 ease-linear group-hover:scale-110 max-[540px]:text-base"
 		>
 			Karmaşıklık
 		</span>
@@ -100,7 +100,7 @@
 			</svg>
 		</div>
 		<span
-			class="group-hover:text-text-primary text-center text-lg font-semibold transition-all duration-300 ease-linear group-hover:scale-110"
+			class="group-hover:text-text-primary text-center text-lg font-semibold transition-all duration-300 ease-linear group-hover:scale-110 max-[540px]:text-base"
 		>
 			Benzersizlik
 		</span>

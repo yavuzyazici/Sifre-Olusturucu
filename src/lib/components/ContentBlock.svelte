@@ -11,8 +11,8 @@
 				src={block.image.src}
 				alt={block.image.alt}
 				title={block.image.title}
-				width="523"
-				height="326"
+				width={block.image.width}
+				height={block.image.height}
 				loading="lazy"
 				class="overflow-hidden object-cover"
 			/>
@@ -33,8 +33,8 @@
 				src={block.image.src}
 				alt={block.image.alt}
 				title={block.image.title}
-				width="523"
-				height="326"
+				width={block.image.width}
+				height={block.image.height}
 				loading="lazy"
 				class="overflow-hidden object-cover"
 			/>
