@@ -1,0 +1,25 @@
+# Şifre Oluşturucu
+
+> Şifre Oluşturucu, ücretsiz ve hesap gerektirmeyen Türkçe bir çevrimiçi şifre (parola) üretme aracıdır. Şifreler kullanıcının tarayıcısında `crypto.getRandomValues` ile üretilir; üretilen şifre sunucuya gönderilmez ve saklanmaz. Uzunluk (1–50 karakter) ve karakter türleri (büyük harf, küçük harf, rakam, sembol) seçilebilir.
+
+Kaynak kodu GitHub'da herkese açıktır. Sitedeki şifre tavsiyeleri NIST SP 800-63B-4 rehberine dayanır: tek başına kullanılan şifrelerde en az 15 karakter, rastgele üretim, her hesap için ayrı şifre; düzenli aralıklarla zorunlu değişiklik yerine yalnızca sızıntı şüphesinde değişiklik.
+
+## Sayfalar
+
+- [Şifre Oluşturucu](https://www.sifreolusturucu.com/): Şifre üretici, nasıl çalıştığı, uzunluğa göre entropi tablosu, güçlü şifre ilkeleri ve sıkça sorulan sorular.
+- [Hakkında](https://www.sifreolusturucu.com/hakkinda/): Aracın amacı, şifrelerin nasıl üretildiği, tavsiyelerin kaynağı ve geliştirici.
+- [Gizlilik Politikası](https://www.sifreolusturucu.com/gizlilik/): Hangi verilerin işlendiği; tarayıcıda saklanan tercihler, Google Analytics ve Cloudflare.
+
+## Temel bilgiler
+
+- Karakter havuzu: 26 büyük harf, 26 küçük harf, 10 rakam ve 28 sembol; dört tür de seçiliyken havuz 90 karakterdir.
+- Her karakter havuzdan eşit olasılıkla seçilir; modülo sapması, aralık dışındaki değerler atılarak önlenir.
+- Şifre gücü entropiye göre gösterilir (uzunluk × log2(havuz)): 40 bitin altı çok zayıf, 40–59 zayıf, 60–79 orta, 80–99 güçlü, 100 bit ve üzeri çok güçlü.
+- Varsayılan uzunluk 18 karakterdir; dört türle yaklaşık 116,9 bit entropi taşır.
+- Uzunluk ve karakter türü tercihleri tarayıcının `localStorage` alanında tutulur; şifrenin kendisi tutulmaz.
+
+## Kaynaklar
+
+- [Kaynak kodu (GitHub)](https://github.com/yavuzyazici/Sifre-Olusturucu): SvelteKit ile yazılmış uygulamanın kaynak kodu.
+- [Geliştirici: Yavuz Selim Yazıcı](https://www.yavuzyazici.com): Geliştiricinin kişisel sitesi.
+- [Site haritası](https://www.sifreolusturucu.com/sitemap.xml): İndekslenebilir sayfaların listesi.
